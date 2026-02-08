@@ -1,0 +1,60 @@
+<!-- Header Section -->
+<div style="background-color:#ff0000; color:white; padding:40px 20px; text-align:center;">
+<h1 style="margin:0; font-size:2.5em;">Vijay Chaudhary</h1>
+<p style="font-size:1.2em; margin:5px 0;">Your Trusted Insurance Broker</p>
+<p style="margin:5px 0;">Experior Financial Group</p>
+</div>
+
+<!-- About Section -->
+<section style="padding:40px 20px; text-align:center;">
+<h2>About Me</h2>
+<p>Hello! I’m Vijay Chaudhary, a dedicated insurance advisor helping clients with Life, Disability, Critical Illness, Super Visa, Visitor Visa, Travel Insurance, RESP, RRSP, TFSA, and FHSA. Your financial security is my priority!</p>
+</section>
+
+<!-- Services Section -->
+<section style="background-color:#f8f8f8; padding:40px 20px; text-align:center;">
+<h2>Services</h2>
+<div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px; margin-top:20px;">
+<div style="background:white; padding:20px; border-radius:10px; width:200px; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+<h3>Life Insurance</h3>
+</div>
+<div style="background:white; padding:20px; border-radius:10px; width:200px; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+<h3>Critical Illness</h3>
+</div>
+<div style="background:white; padding:20px; border-radius:10px; width:200px; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+<h3>Disability</h3>
+</div>
+<div style="background:white; padding:20px; border-radius:10px; width:200px; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+<h3>Super Visa</h3>
+</div>
+<div style="background:white; padding:20px; border-radius:10px; width:200px; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+<h3>Visitor Visa</h3>
+</div>
+<div style="background:white; padding:20px; border-radius:10px; width:200px; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+<h3>Travel Insurance</h3>
+</div>
+<div style="background:white; padding:20px; border-radius:10px; width:200px; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+<h3>RESP / RRSP / TFSA / FHSA</h3>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section style="padding:40px 20px; text-align:center;">
+<h2>Contact Me</h2>
+<p>Phone: <a href="tel:6475215195">647-521-5195</a></p>
+<p>Email: <a href="mailto:vijaychaudhary@myyahoo.com">vijaychaudhary@myyahoo.com</a> | <a href="mailto:vchaudhary@experiorfinancialgroup.com">vchaudhary@experiorfinancialgroup.com</a></p>
+</section>
+
+<!-- Social Section -->
+<section style="background-color:#f8f8f8; padding:40px 20px; text-align:center;">
+<h2>Follow Me</h2>
+<a href="https://www.instagram.com/buildmax_vijay" target="_blank" style="margin:0 10px;">Instagram</a>
+<a href="https://www.facebook.com/VijayChaudhary" target="_blank" style="margin:0 10px;">Facebook</a>
+<a href="https://www.linkedin.com/in/vijaychaudhary" target="_blank" style="margin:0 10px;">LinkedIn</a>
+</section>
+
+<!-- Footer Section -->
+<footer style="background-color:#ff0000; color:white; text-align:center; padding:20px;">
+<p>&copy; 2026 Vijay Chaudhary | Experior Financial Group</p>
+</footer>
